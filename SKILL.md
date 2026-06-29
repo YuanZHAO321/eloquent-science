@@ -19,7 +19,7 @@ reader as efficiently and unambiguously as possible. Two words govern everything
 - **Concision** — say it in as few words as possible.
 - **Precision** — say *exactly* what you mean, no more, no less.
 
-Schultz's organizing metaphor is the **writing/editing funnel**: work from the
+Organizing metaphor is the **writing/editing funnel**: work from the
 largest scale down to the smallest, and revise in the same order.
 
 1. **Document** — does the paper have a clear story, the right structure, the right journal?
